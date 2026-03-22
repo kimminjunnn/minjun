@@ -1,0 +1,50 @@
+.item {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+
+  & + & {
+    margin-top: 12px;
+  }
+}
+
+.item2 {
+  .content {
+    display: none;
+  }
+  &.current {
+    .content {
+      display: block;
+    }
+  }
+}
+.button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border: none;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.content {
+  padding: 16px 20px;
+  border-top: 1px solid #eee;
+  background: #fafafa;
+  line-height: 1.6;
+  font-size: 14px;
+  color: #444;
+}
+
+.icon {
+  transition: transform 0.3s ease;
+}
+
+.iconOpen {
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
